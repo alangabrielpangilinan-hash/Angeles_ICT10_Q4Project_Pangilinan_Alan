@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Classmate System</title>
+
+    <!-- PyScript (NEW WORKING VERSION like your club code) -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: lightblue;
+        }
+
+        .container {
+            width: 500px;
+            margin: auto;
+            margin-top: 40px;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px black(0,0,0,0.1);
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0;
+        }
+
+        button {
+            padding: 10px;
+            width: 100%;
+            margin-top: 10px;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .add { background: lightblue; }
+        .show { background: black; }
+    </style>
+</head>
+
+<body>
+    
+<div class="nav">
+    <a href="index.html">Classmates</a>
+    <a href="attendance.html">Attendance Tracker</a>
+    <a href="gallery.html">Gallery</a>
+</div>
+
+<div class="container">
+
+    <div class="box">
+        <h2>Classmate System</h2>
+
+        <input id="name" placeholder="Name">
+        <input id="section" placeholder="Section">
+        <input id="subject" placeholder="Favorite Subject">
+
+        <button class="add" py-click="add_classmate">Add Classmate</button>
+        <button class="show" py-click="show_classmates">Show Classmates</button>
+    </div>
+
+    <div class="box">
+        <h3>List</h3>
+        <div id="output"></div>
+    </div>
+
+</div>
+
+<script type="py" src="main.py"></script>
+
+</body>
+</html>

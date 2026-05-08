@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Tracker</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, blue, lightblue, blue);
+            color: white;
+        }
+
+        .nav {
+            padding: 15px;
+        }
+
+        .nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+        }
+
+        select, input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .graph {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="nav">
+    <a href="index.html">Classmates</a>
+    <a href="attendance.html">Attendance Tracker</a>
+    <a href="gallery.html">Gallery</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Attendance Tracker</h2>
+
+        <select id="day">
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+        </select>
+
+        <input id="absences" type="number" placeholder="Absences">
+
+        <button py-click="add_attendance">Submit</button>
+    </div>
+
+    <div class="graph">
+        <h3>Weekly Attendance</h3>
+        <div id="attendance_output"></div>
+    </div>
+
+</div>
+
+<script type="py" src="main.py"></script>
+
+</body>
+</html>
